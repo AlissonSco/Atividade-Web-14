@@ -18,8 +18,7 @@ Este projeto corresponde à **Atividade 14** da disciplina de **Desenvolvimento 
 As principais tags do **HTML5** utilizadas nesta atividade foram:  
 
 ```html
-<form>, <label>, <input>,
-<textarea>, <select>, <option>
+<br>, <!-- -->
 ```
 ## 📂 Atividade
 
